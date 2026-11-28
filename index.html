@@ -28,7 +28,7 @@
     ul.made { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
     ul.made li { border-bottom: 1px solid var(--line); }
     ul.made a { display: flex; gap: .85rem; align-items: baseline; padding: .7rem 0; color: inherit; text-decoration: none; }
-    ul.made a:hover .name { color: var(--accent); }
+    ul.made a[href]:hover .name { color: var(--accent); }
     .emoji { width: 1.4rem; text-align: center; flex: none; }
     .name { font-weight: 600; transition: color .15s; }
     .desc { color: var(--muted); margin-left: auto; text-align: right; font-size: .95rem; }
@@ -45,7 +45,7 @@
 
     <h1>👋 hi, i'm Mukul.</h1>
     <div class="intro">
-            <p><strong>Product manager</strong> at <a href="https://www.youtube.com">YouTube</a>, working on Living Room, by day.</p>
+            <p><strong>Product manager</strong> on <a href="https://www.youtube.com">YouTube</a>'s TV app (Living Room) by day.</p>
       <p>Building small tools with AI by night. Also: biking, coffee, new music.</p>
     </div>
 
@@ -55,6 +55,14 @@
       <li><a href="https://highlightshub.mukulg.com"><span class="emoji">📚</span><span class="name">highlight hub</span><span class="desc">your reading highlights, resurfaced</span></a></li>
       <li><a href="https://github.com/MukulGupta1/apple-health-to-sheets"><span class="emoji">❤️</span><span class="name">health log</span><span class="desc">apple health → google sheets, daily</span></a></li>
       <li><a href="https://github.com/MukulGupta1/robinhood-momentum-rebalance"><span class="emoji">📈</span><span class="name">momentum</span><span class="desc">an AI agent that rebalances my portfolio</span></a></li>
+    </ul>
+
+    <h2>work</h2>
+    <ul class="made work">
+      <li><a><span class="emoji">📺</span><span class="name">YouTube · Living Room</span><span class="desc">PM, the TV app · 2024–now</span></a></li>
+      <li><a><span class="emoji">🎶</span><span class="name">YouTube · AI Music</span><span class="desc">PM, Dreamtrack w/ DeepMind · 2022–24</span></a></li>
+      <li><a><span class="emoji">💳</span><span class="name">Google Pay</span><span class="desc">PM, payments &amp; Chrome autofill · 2019–22</span></a></li>
+      <li><a><span class="emoji">🎬</span><span class="name">VidMob</span><span class="desc">data &amp; partnerships · 2018–19</span></a></li>
     </ul>
 
     <footer>
